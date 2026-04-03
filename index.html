@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRAFIČNI MATERIALI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f6f8;
+      color: #222;
+    }
+
+    header {
+      background: linear-gradient(120deg, #0d47a1, #1976d2);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 0;
+      opacity: 0.9;
+    }
+
+    .btns {
+      margin-top: 25px;
+    }
+
+    .btns a {
+      display: inline-block;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      margin: 8px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn-primary {
+      background: white;
+      color: #0d47a1;
+    }
+
+    .btn-primary:hover {
+      background: #e0e0e0;
+    }
+
+    .btn-secondary {
+      border: 2px solid white;
+      color: white;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #0d47a1;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      border-radius: 16px;
+      padding: 18px;
+      background: #f9fafc;
+      border: 1px solid #ddd;
+      transition: 0.2s;
+    }
+
+    .product:hover {
+      transform: translateY(-4px);
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .product h3 {
+      margin-top: 0;
+      color: #222;
+    }
+
+    .product p {
+      margin-bottom: 0;
+      color: #555;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #4fc3f7;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #0d47a1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>GRAFIČNI MATERIALI</h1>
+    <p>Prodaja papirnih izdelkov in materialov za gospodinjstva ter podjetja</p>
+
+    <div class="btns">
+      <a class="btn-primary" href="tel:051488302">📞 Pokliči zdaj</a>
+      <a class="btn-secondary" href="mailto:rolaexpress47@gmail.com">✉ Pošlji e-mail</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>O podjetju</h2>
+      <p>
+        Podjetje <span class="highlight">GRAFIČNI MATERIALI</span> se ukvarja s prodajo kakovostnih papirnih izdelkov.
+        Naši izdelki so primerni za podjetja, gostinstvo, trgovine in gospodinjstva.
+      </p>
+      <p>
+        Nudimo hitro dobavo, kakovostne izdelke ter ugodne cene.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Naši izdelki</h2>
+      <div class="grid">
+        <div class="product">
+          <h3>🧻 WC papir</h3>
+          <p>Kakovosten WC papir v različnih pakiranjih.</p>
+        </div>
+
+        <div class="product">
+          <h3>🧼 Papirne brisače</h3>
+          <p>Role in brisače za gospodinjstva ter podjetja.</p>
+        </div>
+
+        <div class="product">
+          <h3>📦 Papirne role</h3>
+          <p>Industrijske role za čiščenje in uporabo v proizvodnji.</p>
+        </div>
+
+        <div class="product">
+          <h3>🛒 Higienski material</h3>
+          <p>Materiali za gostinstvo, trgovine in skladišča.</p>
+        </div>
+
+        <div class="product">
+          <h3>🧴 Čistila</h3>
+          <p>Izbrana čistila za profesionalno uporabo.</p>
+        </div>
+
+        <div class="product">
+          <h3>🚚 Dostava</h3>
+          <p>Možnost hitre dostave po Sloveniji.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card contact-info">
+      <h2>Kontakt</h2>
+      <p><b>📞 Telefon:</b> <a href="tel:051488302">051 488 302</a></p>
+      <p><b>✉ E-mail:</b> <a href="mailto:rolaexpress47@gmail.com">rolaexpress47@gmail.com</a></p>
+      <p><b>📸 Instagram:</b> <a href="https://instagram.com/rolaexpress_slo" target="_blank">@rolaexpress_slo</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 GRAFIČNI MATERIALI | Vse pravice pridržane</p>
+    <p>Kontakt: <a href="tel:051488302">051 488 302</a> | <a href="mailto:rolaexpress47@gmail.com">rolaexpress47@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
